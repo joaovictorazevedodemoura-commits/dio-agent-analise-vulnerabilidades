@@ -49,7 +49,7 @@ Baixe esta versão especializada do DIO Agent do jeito mais simples para você:
 - **Com Git:** no terminal, rode `git clone https://github.com/joaovictorazevedodemoura-commits/dio-agent-analise-vulnerabilidades.git`
 - **Sem Git:** no topo desta página, clique no botão verde **Code**, depois em **Download ZIP**, e extraia a pasta.
 
-Depois, abra no harness a pasta do projeto, a que tem o arquivo `AGENTS.md` (pelo Git, ela se chama `dio-agent`; pelo .zip, `dio-agent-main`). O harness lê esse arquivo sozinho, e o agente já sabe quem é: o seu mentor de estudos da DIO.
+Depois, abra no harness a pasta do projeto, aquela que contém o arquivo `AGENTS.md`. Se você utilizou Git ou baixou o ZIP, o nome da pasta poderá ser `dio-agent-analise-vulnerabilidades` ou uma variação definida pelo GitHub. O importante é abrir a pasta que contém o `AGENTS.md`.
 
 ### 3️⃣ Converse
 
@@ -102,6 +102,14 @@ As informações desconhecidas foram registradas como pendentes, e a avaliação
 ### Resultado
 
 Os cenários demonstraram a capacidade de identificar uma vulnerabilidade no código, orientar sua correção e coletar informações essenciais antes de propor uma avaliação de segurança.
+
+### 📸 Evidências dos testes
+
+As imagens abaixo registram as principais etapas da implementação e validação da especialização.
+
+- [Análise da vulnerabilidade SQL Injection](evidencias/01-analise-sql-injection.png)
+- [Correção da SQL Injection no código Python](evidencias/02-correcao-sql-injection.png)
+- [Triagem de segurança do servidor Ubuntu](evidencias/03-triagem-seguranca.png)
 
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
