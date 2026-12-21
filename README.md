@@ -4,6 +4,16 @@
 
 O **DIO Agent** é um agente de IA que acompanha você na sua jornada de estudos. Ele conhece as experiências da DIO (Bootcamps, Formações, Cursos, Desafios e muito mais) e ajuda você a estudar, praticar e planejar a sua carreira.
 
+## 🔐 Especialização: análise de vulnerabilidades
+
+Neste projeto, o DIO Agent recebeu uma nova habilidade voltada à **análise defensiva de vulnerabilidades** em códigos, dependências e configurações.
+
+A especialização busca ajudar na identificação de falhas de segurança, na compreensão dos riscos e na orientação de possíveis correções. Antes de sugerir comandos ou testes, o agente deve confirmar a autorização, o escopo e as condições do ambiente analisado.
+
+A análise também considera critérios como impacto, probabilidade e severidade, além de referências como CWE e MITRE ATT&CK quando aplicáveis.
+
+O objetivo é transformar o agente em um apoio ao aprendizado de segurança da informação, priorizando avaliações autorizadas e práticas seguras.
+
 Você não precisa saber programar nem instalar nada complicado. Em **3 passos**, o seu mentor está pronto para usar.
 
 ---
