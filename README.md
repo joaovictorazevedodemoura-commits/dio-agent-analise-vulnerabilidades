@@ -160,16 +160,23 @@ O DIO Agent evolui com o tempo. Se você usou Git, rode `git pull` no terminal, 
 
 ```
 dio-agent/
-├── README.md                Este guia
-├── AGENTS.md                Definição do agente (lida pelo harness)
-├── CLAUDE.md                Atalho para o Claude Code
+├── README.md
+├── AGENTS.md
+├── CLAUDE.md
+├── app.py                         Exemplo local de autenticação SQLite
 ├── agent/
-│   ├── persona.md           A personalidade e o tom do agente
-│   └── knowledge/           O que o agente sabe sobre a DIO
-├── skills/                  Uma pasta por skill, cada uma com o seu SKILL.md
+│   ├── persona.md                 Personalidade e orientações do agente
+│   └── knowledge/
+│       ├── ...                    Conhecimentos originais da DIO
+│       └── security-basics.md     Fundamentos de segurança da informação
+├── skills/
+│   ├── ...                        Skills originais do projeto
+│   └── vulnerability-analysis/
+│       ├── README.md              Documentação da nova skill
+│       └── SKILL.md               Instruções de análise de vulnerabilidades
 └── docs/
-    ├── glossary.md          Glossário de termos
-    └── youcom-mcp.md        Como conectar a busca do You.com
+    ├── glossary.md
+    └── youcom-mcp.md
 ```
 
 ---
