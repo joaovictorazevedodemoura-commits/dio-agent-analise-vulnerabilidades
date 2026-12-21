@@ -69,6 +69,40 @@ Fale naturalmente, com as suas palavras. Nas primeiras vezes, vale usar um dos [
 | [Caminho AI Builder](skills/ai-builder-path/SKILL.md) | Ajuda você a escolher o próximo passo na Carreira AI Builder | "Qual Formação AI Builder combina comigo?" |
 | [Análise de vulnerabilidades](skills/vulnerability-analysis/SKILL.md) | Analisa defensivamente código, dependências e configurações autorizados | "Revise a segurança deste projeto local autorizado." |
 
+## 🧪 Testes realizados
+
+Para verificar o funcionamento da nova habilidade, foram realizados dois cenários em ambiente de laboratório.
+
+### 1. Identificação e correção de SQL Injection
+
+Foi criado um exemplo local de autenticação em Python utilizando SQLite, inicialmente com uma consulta SQL vulnerável à injeção de comandos.
+
+O agente identificou a falha, classificou-a como **CWE-89 (SQL Injection)** e explicou como ela poderia permitir a autenticação indevida.
+
+Em seguida, foi aplicada uma correção utilizando consultas parametrizadas. Após a alteração, foram realizados testes para verificar se:
+
+- O login com credenciais válidas continuava funcionando.
+- Uma senha incorreta era rejeitada.
+- Uma tentativa de SQL Injection não conseguia autenticar o usuário.
+
+### 2. Triagem de segurança de um servidor Ubuntu
+
+Foi apresentado ao agente um cenário de servidor Ubuntu em laboratório. Antes de sugerir qualquer comando, ele solicitou informações sobre:
+
+- Autorização e responsabilidade pelo ambiente.
+- Endereço e escopo da avaliação.
+- Versão do sistema operacional.
+- Serviços, portas e versões dos softwares.
+- Presença de dados sensíveis.
+- Tipos de testes permitidos e proibidos.
+- Janela de manutenção.
+
+As informações desconhecidas foram registradas como pendentes, e a avaliação permaneceu pausada, sem execução de comandos ou testes.
+
+### Resultado
+
+Os cenários demonstraram a capacidade de identificar uma vulnerabilidade no código, orientar sua correção e coletar informações essenciais antes de propor uma avaliação de segurança.
+
 A pesquisa na web usa a busca do seu harness. Se ele não tiver busca própria, veja [como conectar o You.com](docs/youcom-mcp.md), que tem uma opção gratuita.
 
 ---
